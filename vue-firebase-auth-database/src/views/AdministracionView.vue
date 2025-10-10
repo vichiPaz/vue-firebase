@@ -223,12 +223,11 @@ onMounted(() => {
           style="
             background: linear-gradient(
               45deg,
-              var(--treinta-uno-amarillo) 0%,
-              var(--treinta-uno-naranja) 50%,
-              var(--treinta-uno-rojo) 100%
+              var(--treinta-uno-verde) 0%,
+              var(--treinta-uno-azul) 100%
             );
             border: 3px solid var(--treinta-uno-negro);
-            color: var(--treinta-uno-negro);
+            color: white;
             font-weight: bold;
             padding: 15px 30px;
             border-radius: 15px;
