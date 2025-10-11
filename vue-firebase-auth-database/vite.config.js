@@ -10,6 +10,11 @@ export default defineConfig({
     vue(),
     vueDevTools(),
   ],
+  test: {
+    globals: true,      // para usar "describe", "it", "expect" sin importar
+    environment: 'jsdom', // simula el DOM del navegador
+    mockReset: true 
+  },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
